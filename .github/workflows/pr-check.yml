@@ -1,0 +1,11 @@
+name: PR Check
+on:
+  pull_request:
+    branches:
+      - main
+jobs:
+  fail:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Always fail
+        run: exit 1
